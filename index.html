@@ -1,50 +1,6 @@
 <!doctype html>
-<html lang="fr">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#35412b"><meta name="description" content="Le livre d'or audio de Mamour et Laurine — 18 décembre 2027.">
-  <title>Notre livre d'or audio — Mamour & Laurine</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script>
-</head>
-<body>
-  <main class="page-shell">
-    <header class="hero" aria-label="Mamour et Laurine">
-      <div class="hero-shade"></div>
-      <div class="monogram">M <span>|</span> L</div>
-      <p class="couple">MAMOUR <i>&</i> LAURINE</p>
-      <div class="date-line"><span></span>18 DÉCEMBRE 2027<span></span></div>
-    </header>
-    <section class="intro">
-      <p class="eyebrow">UN SOUVENIR À GARDER</p>
-      <h1>Notre livre d’or audio</h1>
-      <p class="subtitle">Laissez-nous un souvenir vocal…</p>
-      <div class="ornament"><span></span>❧<span></span></div>
-      <p class="intro-copy">Un mot, un souvenir, un conseil ou simplement quelques mots pour nous. Nous serons heureux de retrouver votre voix après cette journée.</p>
-    </section>
-    <section class="record-card" aria-labelledby="record-title">
-      <div class="mic-emblem"><span>♫</span></div>
-      <h2 id="record-title">Votre message</h2>
-      <p class="hint">Prenez quelques instants pour nous laisser un message.</p>
-      <label class="name-label" for="guest-name">Votre prénom <small>(facultatif)</small></label>
-      <input id="guest-name" class="name-input" type="text" maxlength="60" placeholder="Comment vous appelez-vous ?" autocomplete="name">
-      <div class="timer" id="timer">00:00 / 03:00</div>
-      <button id="record-btn" class="record-btn" type="button" aria-label="Commencer l'enregistrement"><span class="record-icon">●</span></button>
-      <p id="record-status" class="record-status" aria-live="polite">Appuyez sur le bouton pour commencer</p>
-      <audio id="preview" controls class="preview" hidden></audio>
-      <div class="actions">
-        <button id="redo-btn" class="button button-light" type="button" hidden>Recommencer</button>
-        <button id="send-btn" class="button button-primary" type="button" disabled>Envoyer mon message</button>
-      </div>
-      <p class="privacy-note">Votre message sera conservé dans l’espace privé des mariés. Il ne sera pas visible par les autres invités.</p>
-    </section>
-    <section class="benefits">
-      <div><b>01</b><span>Un souvenir<br>personnel</span></div><div><b>02</b><span>Quelques minutes<br>pour vous exprimer</span></div><div><b>03</b><span>À réécouter<br>après le mariage</span></div>
-    </section>
-    <footer><p class="thanks">Merci de faire partie de notre histoire.</p><div class="footer-ornament">— ❧ —</div><p class="footer-names">MAMOUR & LAURINE · 18.12.2027</p></footer>
-  </main>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="app.js"></script>
-</body></html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#3e4b30"><meta name="description" content="Le livre d’or audio de Mamour et Laurine — 18 décembre 2027."><title>Notre livre d’or audio — Mamour & Laurine</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script></head>
+<body><main class="page-shell"><header class="hero" aria-label="Monogramme et date"><div class="monogram">M <span>|</span> L</div><div class="date-line"><span></span>18 DÉCEMBRE 2027<span></span></div></header>
+<section class="intro"><p class="eyebrow">UN SOUVENIR À GARDER</p><h1>Notre livre d’or audio</h1><p class="subtitle">Laissez-nous un souvenir vocal…</p><div class="ornament"><span></span>❧<span></span></div><p class="intro-copy">Un mot, un souvenir, un conseil ou simplement quelques mots pour nous. Nous serons heureux de retrouver votre voix après cette journée.</p></section>
+<section class="record-card" aria-labelledby="record-title"><div class="mic-emblem">♫</div><h2 id="record-title">Votre message</h2><p class="hint">Prenez quelques instants pour nous laisser un message.</p><label class="name-label" for="guest-name">Votre prénom <small>(facultatif)</small></label><input id="guest-name" class="name-input" type="text" maxlength="60" placeholder="Comment vous appelez-vous ?" autocomplete="name"><div class="timer" id="timer">00:00 / 03:00</div><button id="record-btn" class="record-btn" type="button" aria-label="Commencer l’enregistrement"><span class="record-icon">●</span></button><p id="record-status" class="record-status" aria-live="polite">Appuyez sur le bouton pour commencer</p><audio id="preview" controls class="preview" hidden></audio><div class="actions"><button id="redo-btn" class="button button-light" type="button" hidden>Recommencer</button><button id="send-btn" class="button button-primary" type="button" disabled>Envoyer mon message</button></div><p class="privacy-note">Votre message sera conservé dans l’espace privé des mariés. Il ne sera pas visible par les autres invités.</p></section>
+<section class="benefits"><div><b>01</b><span>Un souvenir<br>personnel</span></div><div><b>02</b><span>Quelques minutes<br>pour vous exprimer</span></div><div><b>03</b><span>À réécouter<br>après le mariage</span></div></section><footer><p class="thanks">Merci de faire partie de notre histoire.</p><div class="footer-ornament">— ❧ —</div><p class="footer-names">MAMOUR & LAURINE · 18.12.2027</p></footer></main><script src="app.js"></script></body></html>
